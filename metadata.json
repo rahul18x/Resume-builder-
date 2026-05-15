@@ -1,0 +1,6 @@
+{
+  "name": "ResumeCraft AI",
+  "description": "Professional resume builder with AI-powered content suggestions and elegant templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
